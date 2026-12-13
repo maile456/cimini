@@ -69,6 +69,21 @@ Deterministic: same input, same output, byte for byte. No model, no network, no 
 - **Not a replacement for `--log-failed`.** It narrows the output further; it does not fetch logs.
 - Tested on Node 18/20/22/24. Zero runtime dependencies.
 
+## Works with (each one has a test)
+
+| Source | Kept as a block |
+|---|---|
+| pytest / Python tracebacks | `E   AssertionError: ...`, frames, `short test summary` |
+| Jest | `FAIL file.test.js`, `● test name`, `Expected / Received` |
+| Go `test` | `--- FAIL: TestX`, `file_test.go:42: got 2 want 3` |
+| Rust `cargo` | `error[E0382]`, `-->` spans, `could not compile` |
+| Maven / Gradle | `[ERROR] Failures:`, `FAILURE: Build failed` |
+| TypeScript / compilers | `error TS2322`, `error[E...]`, caret underlines |
+| GitHub Actions | `##[error]Process completed with exit code 1` |
+| GitLab CI | `ERROR: Job failed: exit code 1` |
+
+Anything else falls back to the generic `ERROR / FAILED / Exception` markers. A new format is usually one regex.
+
 ## Options
 
 ```

@@ -77,6 +77,12 @@ const FATAL = [
   /^\s*✗|^\s*×|^\s*✘/,               // cross markers used by many runners
   /^\s*E\s{2,}\S/,                    // pytest failure detail ("E   AssertionError: ...")
   /^\s*>\s{2,}\S/,                    // pytest source pointer (">       response = ...")
+  /^\s*●\s/,                          // jest failed-test bullet
+  /^\s*FAIL\s+\S+\.(?:js|jsx|ts|tsx|mjs|cjs)\s*$/, // jest per-file FAIL line
+  /^\s*\[ERROR\]/,                    // maven / gradle
+  /^\s*FAILURE:\s/,                   // gradle build failure header
+  /^\s*##\[error\]/,                  // GitHub Actions annotation
+  /^\s*---\s+FAIL:/,                  // go test
   /^\s*File ".+", line \d+/,          // Python traceback frames
   /^\s*raise\s+\w*(?:Error|Exception)\b/,
   /^\s*(?:BUILD|Build|Compilation|Tests?)\s+(?:FAILED|failed)/,
@@ -159,18 +165,42 @@ function analyse(lines, opts) {
   const keep = new Uint8Array(total);
   const failureLines = [];
 
-  const isBoundary = (s) => /^\s*$/.test(s) || /^\s*(?:[-=_*#~]{4,})\s*$/.test(s);
+  const isBlank = (s) => /^\s*$/.test(s);
+  const isRule = (s) => /^\s*(?:[-=_*#~]{4,})\s*$/.test(s);
+  const isBoundary = (s) => isBlank(s) || isRule(s);
 
   // A failure is kept as a *block*: walk up to the previous boundary and down to
   // the next one, so the whole traceback / stack / assertion stays intact.
+  // Blank lines are transparent (jest puts one between every assertion part),
+  // a hard rule line is not.
   const expand = (i) => {
     let from = i, up = 0;
-    const maxUp = Math.max(6, opts.context * 4);
-    while (from > 0 && up < maxUp && !isBoundary(lines[from - 1])) { from--; up++; }
+    const maxUp = Math.max(8, opts.context * 5);
+    while (from > 0 && up < maxUp) {
+      const prev = lines[from - 1];
+      if (isBlank(prev)) {
+        let k = from - 1, blanks = 0;
+        while (k >= 0 && isBlank(lines[k]) && blanks < 2) { k--; blanks++; }
+        if (k < 0 || isRule(lines[k]) || up >= maxUp) break;
+        from = k; up += blanks + 1;
+        continue;
+      }
+      if (isRule(prev) && up >= 2) break;
+      from--; up++;
+    }
+
     let to = i, down = 0;
-    const maxDown = Math.max(10, opts.context * 5);
+    const maxDown = Math.max(14, opts.context * 6);
     while (to < total - 1 && down < maxDown) {
-      if (isBoundary(lines[to + 1]) && down >= 2) break;
+      const nxt = lines[to + 1];
+      if (isBlank(nxt)) {
+        let k = to + 1, blanks = 0;
+        while (k < total && isBlank(lines[k]) && blanks < 2) { k++; blanks++; }
+        if (k >= total || isRule(lines[k]) || down >= maxDown) break;
+        to = k; down += blanks + 1;
+        continue;
+      }
+      if (isRule(nxt) && down >= 2) break;
       to++; down++;
     }
     return [from, to];

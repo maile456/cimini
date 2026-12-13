@@ -7,7 +7,7 @@
   "files": ["cimini.mjs", "README.md", "LICENSE"],
   "engines": { "node": ">=18" },
   "scripts": {
-    "test": "node --test test/cimini.test.mjs",
+    "test": "node --test test/cimini.test.mjs test/formats.test.mjs",
     "demo": "node cimini.mjs examples/build.log",
     "sample": "node test/make-sample.mjs"
   },

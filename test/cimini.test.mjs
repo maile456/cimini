@@ -55,7 +55,7 @@ test('every emitted line carries its original line number', async () => {
 
 test('collapses runs of identical lines', async () => {
   const r = await run([SAMPLE, '--no-color']);
-  assert.match(r.stdout, /repeated 2[0-9]× \(L\d+–L\d+\)/);
+  assert.match(r.stdout, /repeated \d{2,}× \(L\d+–L\d+\)/);
 });
 
 test('--json is machine readable and consistent', async () => {

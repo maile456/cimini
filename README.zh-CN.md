@@ -63,6 +63,21 @@ cimini 保留的是**块**，不是关键词：
 - **不替代 `--log-failed`。** 它只做二次压缩，不负责拉日志。
 - 在 Node 18/20/22/24 上测过，零运行时依赖。
 
+## 实测支持的格式（每种都有测试）
+
+| 来源 | 保留成整块的内容 |
+|---|---|
+| pytest / Python traceback | `E   AssertionError: ...`、调用帧、`short test summary` |
+| Jest | `FAIL file.test.js`、`● 测试名`、`Expected / Received` |
+| Go `test` | `--- FAIL: TestX`、`file_test.go:42: got 2 want 3` |
+| Rust `cargo` | `error[E0382]`、`-->` 定位、`could not compile` |
+| Maven / Gradle | `[ERROR] Failures:`、`FAILURE: Build failed` |
+| TypeScript / 编译器 | `error TS2322`、`error[E...]`、`^^^^` 下划线 |
+| GitHub Actions | `##[error]Process completed with exit code 1` |
+| GitLab CI | `ERROR: Job failed: exit code 1` |
+
+其它格式回退到通用的 `ERROR / FAILED / Exception` 标记。加一种格式通常就是加一条正则。
+
 ## 参数
 
 ```
