@@ -1,0 +1,623 @@
+Run actions/setup-python@v5
+  Found in cache @ /opt/hostedtoolcache/Python/3.12.4/x64
+Run pip install -r requirements-dev.txt
+Collecting package-0==1.0.0
+  Downloading https://files.pythonhosted.org/packages/0/pkg-0.whl (1.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 0% 0.0/42.0 MB
+Collecting package-1==2.1.7
+  Downloading https://files.pythonhosted.org/packages/1/pkg-1.whl (2.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3% 1.1/42.0 MB
+Collecting package-2==3.2.14
+  Downloading https://files.pythonhosted.org/packages/2/pkg-2.whl (3.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6% 2.2/42.0 MB
+Collecting package-3==4.3.21
+  Downloading https://files.pythonhosted.org/packages/3/pkg-3.whl (4.3 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9% 3.3/42.0 MB
+Collecting package-4==5.4.28
+  Downloading https://files.pythonhosted.org/packages/4/pkg-4.whl (5.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 12% 4.4/42.0 MB
+Collecting package-5==6.5.5
+  Downloading https://files.pythonhosted.org/packages/5/pkg-5.whl (6.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 15% 5.5/42.0 MB
+Collecting package-6==7.6.12
+  Downloading https://files.pythonhosted.org/packages/6/pkg-6.whl (7.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 18% 6.6/42.0 MB
+Collecting package-7==8.7.19
+  Downloading https://files.pythonhosted.org/packages/7/pkg-7.whl (8.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 21% 7.7/42.0 MB
+Collecting package-8==9.8.26
+  Downloading https://files.pythonhosted.org/packages/8/pkg-8.whl (9.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 24% 8.8/42.0 MB
+Collecting package-9==1.9.3
+  Downloading https://files.pythonhosted.org/packages/9/pkg-9.whl (10.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 27% 9.9/42.0 MB
+Collecting package-10==2.10.10
+  Downloading https://files.pythonhosted.org/packages/10/pkg-10.whl (11.10 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 30% 10.10/42.0 MB
+Collecting package-11==3.11.17
+  Downloading https://files.pythonhosted.org/packages/11/pkg-11.whl (12.11 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 33% 11.11/42.0 MB
+Collecting package-12==4.12.24
+  Downloading https://files.pythonhosted.org/packages/12/pkg-12.whl (13.12 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 36% 12.12/42.0 MB
+Collecting package-13==5.13.1
+  Downloading https://files.pythonhosted.org/packages/13/pkg-13.whl (14.13 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 39% 13.13/42.0 MB
+Collecting package-14==6.14.8
+  Downloading https://files.pythonhosted.org/packages/14/pkg-14.whl (15.14 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 42% 14.14/42.0 MB
+Collecting package-15==7.15.15
+  Downloading https://files.pythonhosted.org/packages/15/pkg-15.whl (16.15 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 45% 15.15/42.0 MB
+Collecting package-16==8.16.22
+  Downloading https://files.pythonhosted.org/packages/16/pkg-16.whl (17.16 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 48% 16.16/42.0 MB
+Collecting package-17==9.17.29
+  Downloading https://files.pythonhosted.org/packages/17/pkg-17.whl (18.17 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 51% 17.17/42.0 MB
+Collecting package-18==1.18.6
+  Downloading https://files.pythonhosted.org/packages/18/pkg-18.whl (19.18 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 54% 18.18/42.0 MB
+Collecting package-19==2.19.13
+  Downloading https://files.pythonhosted.org/packages/19/pkg-19.whl (20.19 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 57% 19.19/42.0 MB
+Collecting package-20==3.20.20
+  Downloading https://files.pythonhosted.org/packages/20/pkg-20.whl (21.20 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 60% 20.20/42.0 MB
+Collecting package-21==4.21.27
+  Downloading https://files.pythonhosted.org/packages/21/pkg-21.whl (22.21 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 63% 21.21/42.0 MB
+Collecting package-22==5.22.4
+  Downloading https://files.pythonhosted.org/packages/22/pkg-22.whl (23.22 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 66% 22.22/42.0 MB
+Collecting package-23==6.23.11
+  Downloading https://files.pythonhosted.org/packages/23/pkg-23.whl (24.23 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 69% 23.23/42.0 MB
+Collecting package-24==7.24.18
+  Downloading https://files.pythonhosted.org/packages/24/pkg-24.whl (25.24 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 72% 24.24/42.0 MB
+Collecting package-25==8.25.25
+  Downloading https://files.pythonhosted.org/packages/25/pkg-25.whl (26.25 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 75% 25.25/42.0 MB
+Collecting package-26==9.26.2
+  Downloading https://files.pythonhosted.org/packages/26/pkg-26.whl (27.26 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 78% 26.26/42.0 MB
+Collecting package-27==1.27.9
+  Downloading https://files.pythonhosted.org/packages/27/pkg-27.whl (28.27 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 81% 27.27/42.0 MB
+Collecting package-28==2.28.16
+  Downloading https://files.pythonhosted.org/packages/28/pkg-28.whl (29.28 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 84% 28.28/42.0 MB
+Collecting package-29==3.29.23
+  Downloading https://files.pythonhosted.org/packages/29/pkg-29.whl (30.29 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 87% 29.29/42.0 MB
+Collecting package-30==4.30.0
+  Downloading https://files.pythonhosted.org/packages/30/pkg-30.whl (31.30 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 90% 30.30/42.0 MB
+Collecting package-31==5.31.7
+  Downloading https://files.pythonhosted.org/packages/31/pkg-31.whl (32.31 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 93% 31.31/42.0 MB
+Collecting package-32==6.32.14
+  Downloading https://files.pythonhosted.org/packages/32/pkg-32.whl (33.32 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 96% 32.32/42.0 MB
+Collecting package-33==7.33.21
+  Downloading https://files.pythonhosted.org/packages/33/pkg-33.whl (34.33 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 99% 33.33/42.0 MB
+Collecting package-34==8.34.28
+  Downloading https://files.pythonhosted.org/packages/34/pkg-34.whl (35.34 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2% 34.34/42.0 MB
+Collecting package-35==9.35.5
+  Downloading https://files.pythonhosted.org/packages/35/pkg-35.whl (36.35 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 5% 35.35/42.0 MB
+Collecting package-36==1.36.12
+  Downloading https://files.pythonhosted.org/packages/36/pkg-36.whl (37.36 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 8% 36.36/42.0 MB
+Collecting package-37==2.37.19
+  Downloading https://files.pythonhosted.org/packages/37/pkg-37.whl (38.37 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 11% 37.37/42.0 MB
+Collecting package-38==3.38.26
+  Downloading https://files.pythonhosted.org/packages/38/pkg-38.whl (39.38 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 14% 38.38/42.0 MB
+Collecting package-39==4.39.3
+  Downloading https://files.pythonhosted.org/packages/39/pkg-39.whl (40.39 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 17% 39.39/42.0 MB
+Collecting package-40==5.40.10
+  Downloading https://files.pythonhosted.org/packages/40/pkg-40.whl (1.40 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 20% 40.40/42.0 MB
+Collecting package-41==6.41.17
+  Downloading https://files.pythonhosted.org/packages/41/pkg-41.whl (2.41 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 23% 41.41/42.0 MB
+Collecting package-42==7.42.24
+  Downloading https://files.pythonhosted.org/packages/42/pkg-42.whl (3.42 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 26% 42.42/42.0 MB
+Collecting package-43==8.43.1
+  Downloading https://files.pythonhosted.org/packages/43/pkg-43.whl (4.43 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 29% 43.43/42.0 MB
+Collecting package-44==9.44.8
+  Downloading https://files.pythonhosted.org/packages/44/pkg-44.whl (5.44 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 32% 44.44/42.0 MB
+Collecting package-45==1.45.15
+  Downloading https://files.pythonhosted.org/packages/45/pkg-45.whl (6.45 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35% 45.45/42.0 MB
+Collecting package-46==2.46.22
+  Downloading https://files.pythonhosted.org/packages/46/pkg-46.whl (7.46 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 38% 46.46/42.0 MB
+Collecting package-47==3.47.29
+  Downloading https://files.pythonhosted.org/packages/47/pkg-47.whl (8.47 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 41% 47.47/42.0 MB
+Collecting package-48==4.48.6
+  Downloading https://files.pythonhosted.org/packages/48/pkg-48.whl (9.48 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 44% 48.48/42.0 MB
+Collecting package-49==5.49.13
+  Downloading https://files.pythonhosted.org/packages/49/pkg-49.whl (10.49 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 47% 49.49/42.0 MB
+Collecting package-50==6.50.20
+  Downloading https://files.pythonhosted.org/packages/50/pkg-50.whl (11.50 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 50% 0.50/42.0 MB
+Collecting package-51==7.51.27
+  Downloading https://files.pythonhosted.org/packages/51/pkg-51.whl (12.51 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 53% 1.51/42.0 MB
+Collecting package-52==8.52.4
+  Downloading https://files.pythonhosted.org/packages/52/pkg-52.whl (13.52 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 56% 2.52/42.0 MB
+Collecting package-53==9.53.11
+  Downloading https://files.pythonhosted.org/packages/53/pkg-53.whl (14.53 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59% 3.53/42.0 MB
+Collecting package-54==1.54.18
+  Downloading https://files.pythonhosted.org/packages/54/pkg-54.whl (15.54 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 62% 4.54/42.0 MB
+Collecting package-55==2.55.25
+  Downloading https://files.pythonhosted.org/packages/55/pkg-55.whl (16.55 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 65% 5.55/42.0 MB
+Collecting package-56==3.56.2
+  Downloading https://files.pythonhosted.org/packages/56/pkg-56.whl (17.56 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 68% 6.56/42.0 MB
+Collecting package-57==4.57.9
+  Downloading https://files.pythonhosted.org/packages/57/pkg-57.whl (18.57 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 71% 7.57/42.0 MB
+Collecting package-58==5.58.16
+  Downloading https://files.pythonhosted.org/packages/58/pkg-58.whl (19.58 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 74% 8.58/42.0 MB
+Collecting package-59==6.59.23
+  Downloading https://files.pythonhosted.org/packages/59/pkg-59.whl (20.59 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 77% 9.59/42.0 MB
+Building wheel for cryptography (pyproject.toml): finished with status done
+Successfully installed cryptography-42.0.5 pytest-8.2.2 pytest-asyncio-0.23.7
+
+Run pytest -q
+============================= test session starts ==============================
+platform linux -- Python 3.12.4, pytest-8.2.2, pluggy-1.5.0
+rootdir: /home/runner/work/api/api
+collected 214 items
+
+tests/test_billing.py::test_invoice_0 PASSED [ 0%]
+tests/test_billing.py::test_invoice_1 PASSED [ 1%]
+tests/test_billing.py::test_invoice_2 PASSED [ 2%]
+tests/test_billing.py::test_invoice_3 PASSED [ 3%]
+tests/test_billing.py::test_invoice_4 PASSED [ 4%]
+tests/test_billing.py::test_invoice_5 PASSED [ 5%]
+tests/test_billing.py::test_invoice_6 PASSED [ 6%]
+tests/test_billing.py::test_invoice_7 PASSED [ 7%]
+tests/test_billing.py::test_invoice_8 PASSED [ 8%]
+tests/test_billing.py::test_invoice_9 PASSED [ 9%]
+tests/test_billing.py::test_invoice_10 PASSED [ 10%]
+tests/test_billing.py::test_invoice_11 PASSED [ 11%]
+tests/test_billing.py::test_invoice_12 PASSED [ 12%]
+tests/test_billing.py::test_invoice_13 PASSED [ 13%]
+tests/test_billing.py::test_invoice_14 PASSED [ 14%]
+tests/test_billing.py::test_invoice_15 PASSED [ 15%]
+tests/test_billing.py::test_invoice_16 PASSED [ 16%]
+tests/test_billing.py::test_invoice_17 PASSED [ 17%]
+tests/test_billing.py::test_invoice_18 PASSED [ 18%]
+tests/test_billing.py::test_invoice_19 PASSED [ 19%]
+tests/test_billing.py::test_invoice_20 PASSED [ 20%]
+tests/test_billing.py::test_invoice_21 PASSED [ 21%]
+tests/test_billing.py::test_invoice_22 PASSED [ 22%]
+tests/test_billing.py::test_invoice_23 PASSED [ 23%]
+tests/test_billing.py::test_invoice_24 PASSED [ 24%]
+tests/test_billing.py::test_invoice_25 PASSED [ 25%]
+tests/test_billing.py::test_invoice_26 PASSED [ 26%]
+tests/test_billing.py::test_invoice_27 PASSED [ 27%]
+tests/test_billing.py::test_invoice_28 PASSED [ 28%]
+tests/test_billing.py::test_invoice_29 PASSED [ 29%]
+tests/test_billing.py::test_invoice_30 PASSED [ 30%]
+tests/test_billing.py::test_invoice_31 PASSED [ 31%]
+tests/test_billing.py::test_invoice_32 PASSED [ 32%]
+tests/test_billing.py::test_invoice_33 PASSED [ 33%]
+tests/test_billing.py::test_invoice_34 PASSED [ 34%]
+tests/test_billing.py::test_invoice_35 PASSED [ 35%]
+tests/test_billing.py::test_invoice_36 PASSED [ 36%]
+tests/test_billing.py::test_invoice_37 PASSED [ 37%]
+tests/test_billing.py::test_invoice_38 PASSED [ 38%]
+tests/test_billing.py::test_invoice_39 PASSED [ 39%]
+tests/test_billing.py::test_invoice_40 PASSED [ 40%]
+tests/test_billing.py::test_invoice_41 PASSED [ 41%]
+tests/test_billing.py::test_invoice_42 PASSED [ 42%]
+tests/test_billing.py::test_invoice_43 PASSED [ 43%]
+tests/test_billing.py::test_invoice_44 PASSED [ 44%]
+tests/test_billing.py::test_invoice_45 PASSED [ 45%]
+tests/test_billing.py::test_invoice_46 PASSED [ 46%]
+tests/test_billing.py::test_invoice_47 PASSED [ 47%]
+tests/test_billing.py::test_invoice_48 PASSED [ 48%]
+tests/test_billing.py::test_invoice_49 PASSED [ 49%]
+tests/test_billing.py::test_invoice_50 PASSED [ 50%]
+tests/test_billing.py::test_invoice_51 PASSED [ 51%]
+tests/test_billing.py::test_invoice_52 PASSED [ 52%]
+tests/test_billing.py::test_invoice_53 PASSED [ 53%]
+tests/test_billing.py::test_invoice_54 PASSED [ 54%]
+tests/test_billing.py::test_invoice_55 PASSED [ 55%]
+tests/test_billing.py::test_invoice_56 PASSED [ 56%]
+tests/test_billing.py::test_invoice_57 PASSED [ 57%]
+tests/test_billing.py::test_invoice_58 PASSED [ 58%]
+tests/test_billing.py::test_invoice_59 PASSED [ 59%]
+tests/test_billing.py::test_invoice_60 PASSED [ 60%]
+tests/test_billing.py::test_invoice_61 PASSED [ 61%]
+tests/test_billing.py::test_invoice_62 PASSED [ 62%]
+tests/test_billing.py::test_invoice_63 PASSED [ 63%]
+tests/test_billing.py::test_invoice_64 PASSED [ 64%]
+tests/test_billing.py::test_invoice_65 PASSED [ 65%]
+tests/test_billing.py::test_invoice_66 PASSED [ 66%]
+tests/test_billing.py::test_invoice_67 PASSED [ 67%]
+tests/test_billing.py::test_invoice_68 PASSED [ 68%]
+tests/test_billing.py::test_invoice_69 PASSED [ 69%]
+tests/test_billing.py::test_invoice_70 PASSED [ 70%]
+tests/test_billing.py::test_invoice_71 PASSED [ 71%]
+tests/test_billing.py::test_invoice_72 PASSED [ 72%]
+tests/test_billing.py::test_invoice_73 PASSED [ 73%]
+tests/test_billing.py::test_invoice_74 PASSED [ 74%]
+tests/test_billing.py::test_invoice_75 PASSED [ 75%]
+tests/test_billing.py::test_invoice_76 PASSED [ 76%]
+tests/test_billing.py::test_invoice_77 PASSED [ 77%]
+tests/test_billing.py::test_invoice_78 PASSED [ 78%]
+tests/test_billing.py::test_invoice_79 PASSED [ 79%]
+tests/test_auth.py::test_login_0 PASSED [ 0%]
+tests/test_auth.py::test_login_1 PASSED [ 1%]
+tests/test_auth.py::test_login_2 PASSED [ 2%]
+tests/test_auth.py::test_login_3 PASSED [ 3%]
+tests/test_auth.py::test_login_4 PASSED [ 4%]
+tests/test_auth.py::test_login_5 PASSED [ 5%]
+tests/test_auth.py::test_login_6 PASSED [ 6%]
+tests/test_auth.py::test_login_7 PASSED [ 7%]
+tests/test_auth.py::test_login_8 PASSED [ 8%]
+tests/test_auth.py::test_login_9 PASSED [ 9%]
+tests/test_auth.py::test_login_10 PASSED [ 10%]
+tests/test_auth.py::test_login_11 PASSED [ 11%]
+tests/test_auth.py::test_login_12 PASSED [ 12%]
+tests/test_auth.py::test_login_13 PASSED [ 13%]
+tests/test_auth.py::test_login_14 PASSED [ 14%]
+tests/test_auth.py::test_login_15 PASSED [ 15%]
+tests/test_auth.py::test_login_16 PASSED [ 16%]
+tests/test_auth.py::test_login_17 PASSED [ 17%]
+tests/test_auth.py::test_login_18 PASSED [ 18%]
+tests/test_auth.py::test_login_19 PASSED [ 19%]
+tests/test_auth.py::test_login_20 PASSED [ 20%]
+tests/test_auth.py::test_login_21 PASSED [ 21%]
+tests/test_auth.py::test_login_22 PASSED [ 22%]
+tests/test_auth.py::test_login_23 PASSED [ 23%]
+tests/test_auth.py::test_login_24 PASSED [ 24%]
+tests/test_auth.py::test_login_25 PASSED [ 25%]
+tests/test_auth.py::test_login_26 PASSED [ 26%]
+tests/test_auth.py::test_login_27 PASSED [ 27%]
+tests/test_auth.py::test_login_28 PASSED [ 28%]
+tests/test_auth.py::test_login_29 PASSED [ 29%]
+tests/test_auth.py::test_login_30 PASSED [ 30%]
+tests/test_auth.py::test_login_31 PASSED [ 31%]
+tests/test_auth.py::test_login_32 PASSED [ 32%]
+tests/test_auth.py::test_login_33 PASSED [ 33%]
+tests/test_auth.py::test_login_34 PASSED [ 34%]
+tests/test_auth.py::test_login_35 PASSED [ 35%]
+tests/test_auth.py::test_login_36 PASSED [ 36%]
+tests/test_auth.py::test_login_37 PASSED [ 37%]
+tests/test_auth.py::test_login_38 PASSED [ 38%]
+tests/test_auth.py::test_login_39 PASSED [ 39%]
+
+=================================== FAILURES ===================================
+__________________________ test_retry_backoff_after_429 __________________________
+
+client = <httpx.Client object at 0x7f9c2b0a5d90>
+
+    async def test_retry_backoff_after_429():
+        client = RetryClient(max_attempts=3, base_delay=0.05)
+>       response = await client.get("/v1/charges")
+
+tests/test_api.py:182: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+src/retry.py:64: in get
+    raise AssertionError(f"attempts={attempts} != 3")
+E   AssertionError: attempts=2 != 3
+E   assert 2 == 3
+E    +  where 2 = <RetryClient>.attempts
+
+During handling of the above exception, another exception occurred:
+
+src/retry.py:71: in _sleep
+    await asyncio.sleep(delay * (2 ** attempt))
+E   TypeError: unsupported operand type(s) for *: 'NoneType' and 'int'
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=1ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=2ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=3ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=4ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=5ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=6ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=7ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=8ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=9ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=10ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=11ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=12ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=13ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=14ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=15ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=16ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=17ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=18ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=19ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=20ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=1ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=2ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=3ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=4ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=5ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=6ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=7ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=8ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=9ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=10ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=11ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=12ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=13ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=14ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=15ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=16ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=17ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=18ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=19ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=20ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=1ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=2ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=3ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=4ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=5ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=6ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=7ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=8ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=9ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=10ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=11ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=12ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=13ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=14ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=15ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=16ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=17ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=18ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=19ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=20ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=1ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=2ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=3ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=4ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=5ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=6ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=7ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=8ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=9ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=10ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=11ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=12ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=13ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=14ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=15ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=16ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=17ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=18ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=19ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=20ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=1ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=2ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=3ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=4ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=5ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=6ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=7ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=8ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=9ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=10ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=11ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=12ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=13ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=14ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=15ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=16ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=17ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=18ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=19ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=20ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=1ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=2ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=3ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=4ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=5ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=6ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=7ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=8ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=9ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=10ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=11ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=12ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=13ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=14ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=15ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=16ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=17ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=18ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=19ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=20ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=1ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=2ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=3ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=4ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=5ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=6ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=7ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=8ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=9ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=10ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=11ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=12ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=13ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=14ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=15ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=16ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=17ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=18ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=19ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=20ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=1ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=2ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=3ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=4ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=5ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=6ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=7ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=8ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=9ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=10ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=11ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=12ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=13ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=14ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=15ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=16ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=17ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=18ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=19ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=20ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=1ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=2ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=3ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=4ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=5ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=6ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=7ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=8ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=9ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=10ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=11ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=12ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=13ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=14ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=15ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=16ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=17ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=18ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=19ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=20ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=1ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=2ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=3ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=4ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=5ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=6ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=7ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=8ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=9ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=10ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=11ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=12ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=13ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=14ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=15ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=16ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=17ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=18ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=19ms
+INFO  src.db.session  query=SELECT * FROM charges WHERE id=$1  elapsed=20ms
+WARNING  src.retry  retry budget exhausted after 2 attempts
+DEBUG  src.http  timing total=0.0ms status=429
+DEBUG  src.http  timing total=1.3ms status=429
+DEBUG  src.http  timing total=2.6ms status=429
+DEBUG  src.http  timing total=3.9ms status=429
+DEBUG  src.http  timing total=4.12ms status=429
+DEBUG  src.http  timing total=5.15ms status=429
+DEBUG  src.http  timing total=6.18ms status=429
+DEBUG  src.http  timing total=7.21ms status=429
+DEBUG  src.http  timing total=8.24ms status=429
+DEBUG  src.http  timing total=9.27ms status=429
+DEBUG  src.http  timing total=10.30ms status=429
+DEBUG  src.http  timing total=11.33ms status=429
+DEBUG  src.http  timing total=12.36ms status=429
+DEBUG  src.http  timing total=13.39ms status=429
+DEBUG  src.http  timing total=14.42ms status=429
+DEBUG  src.http  timing total=15.45ms status=429
+DEBUG  src.http  timing total=16.48ms status=429
+DEBUG  src.http  timing total=17.51ms status=429
+DEBUG  src.http  timing total=18.54ms status=429
+DEBUG  src.http  timing total=19.57ms status=429
+DEBUG  src.http  timing total=20.60ms status=429
+DEBUG  src.http  timing total=21.63ms status=429
+DEBUG  src.http  timing total=22.66ms status=429
+DEBUG  src.http  timing total=23.69ms status=429
+DEBUG  src.http  timing total=24.72ms status=429
+DEBUG  src.http  timing total=25.75ms status=429
+DEBUG  src.http  timing total=26.78ms status=429
+DEBUG  src.http  timing total=27.81ms status=429
+DEBUG  src.http  timing total=28.84ms status=429
+DEBUG  src.http  timing total=29.87ms status=429
+
+=========================== short test summary info ============================
+FAILED tests/test_api.py::test_retry_backoff_after_429 - AssertionError: attem...
+========================= 1 failed, 213 passed in 41.20s =========================
+
+Run make lint
+src/module_0.py:0:1: F401 'os' imported but unused
+src/module_1.py:3:1: F401 'os' imported but unused
+src/module_2.py:6:1: F401 'os' imported but unused
+src/module_3.py:9:1: F401 'os' imported but unused
+src/module_4.py:12:1: F401 'os' imported but unused
+src/module_5.py:15:1: F401 'os' imported but unused
+src/module_6.py:18:1: F401 'os' imported but unused
+src/module_7.py:21:1: F401 'os' imported but unused
+src/module_8.py:24:1: F401 'os' imported but unused
+src/module_9.py:27:1: F401 'os' imported but unused
+src/module_10.py:30:1: F401 'os' imported but unused
+src/module_11.py:33:1: F401 'os' imported but unused
+src/module_12.py:36:1: F401 'os' imported but unused
+src/module_13.py:39:1: F401 'os' imported but unused
+src/module_14.py:42:1: F401 'os' imported but unused
+src/module_15.py:45:1: F401 'os' imported but unused
+src/module_16.py:48:1: F401 'os' imported but unused
+src/module_17.py:51:1: F401 'os' imported but unused
+src/module_18.py:54:1: F401 'os' imported but unused
+src/module_19.py:57:1: F401 'os' imported but unused
+src/module_20.py:60:1: F401 'os' imported but unused
+src/module_21.py:63:1: F401 'os' imported but unused
+src/module_22.py:66:1: F401 'os' imported but unused
+src/module_23.py:69:1: F401 'os' imported but unused
+src/module_24.py:72:1: F401 'os' imported but unused
+src/module_25.py:75:1: F401 'os' imported but unused
+src/module_26.py:78:1: F401 'os' imported but unused
+src/module_27.py:81:1: F401 'os' imported but unused
+src/module_28.py:84:1: F401 'os' imported but unused
+src/module_29.py:87:1: F401 'os' imported but unused
+src/module_30.py:90:1: F401 'os' imported but unused
+src/module_31.py:93:1: F401 'os' imported but unused
+src/module_32.py:96:1: F401 'os' imported but unused
+src/module_33.py:99:1: F401 'os' imported but unused
+src/module_34.py:102:1: F401 'os' imported but unused
+src/module_35.py:105:1: F401 'os' imported but unused
+src/module_36.py:108:1: F401 'os' imported but unused
+src/module_37.py:111:1: F401 'os' imported but unused
+src/module_38.py:114:1: F401 'os' imported but unused
+src/module_39.py:117:1: F401 'os' imported but unused
+src/module_40.py:120:1: F401 'os' imported but unused
+src/module_41.py:123:1: F401 'os' imported but unused
+src/module_42.py:126:1: F401 'os' imported but unused
+src/module_43.py:129:1: F401 'os' imported but unused
+src/module_44.py:132:1: F401 'os' imported but unused
+src/module_45.py:135:1: F401 'os' imported but unused
+src/module_46.py:138:1: F401 'os' imported but unused
+src/module_47.py:141:1: F401 'os' imported but unused
+src/module_48.py:144:1: F401 'os' imported but unused
+src/module_49.py:147:1: F401 'os' imported but unused
+exit code 1
