@@ -3,19 +3,38 @@
   "version": "0.1.0",
   "description": "Shrink a 12,000-line CI log to the 20 lines that matter. Zero dependencies, no LLM, no API key.",
   "type": "module",
-  "bin": { "cimini": "./cimini.mjs" },
-  "files": ["cimini.mjs", "README.md", "LICENSE"],
-  "engines": { "node": ">=18" },
+  "bin": {
+    "cimini": "cimini.mjs"
+  },
+  "files": [
+    "cimini.mjs",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
   "scripts": {
     "test": "node --test test/cimini.test.mjs test/formats.test.mjs",
     "demo": "node cimini.mjs examples/build.log",
     "sample": "node test/make-sample.mjs"
   },
   "keywords": [
-    "ci", "logs", "log-compression", "github-actions", "developer-tools",
-    "cli", "zero-dependency", "traceback", "build-logs", "devops"
+    "ci",
+    "logs",
+    "log-compression",
+    "github-actions",
+    "developer-tools",
+    "cli",
+    "zero-dependency",
+    "traceback",
+    "build-logs",
+    "devops"
   ],
   "license": "MIT",
-  "repository": { "type": "git", "url": "https://github.com/maile123/cimini" },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/maile456/cimini.git"
+  },
   "author": "maile123"
 }
